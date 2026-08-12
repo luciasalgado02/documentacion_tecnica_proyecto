@@ -17,9 +17,14 @@ flowchart TD
 
 ---
 
+
 ## 💻 Componentes Principales
 
 1. **Módulo de Configuración Terapéutica:** Interfaz orientada al profesional para ajustar velocidad, número de repeticiones, duraciones y pausas de cada ejercicio.
 2. **Avatar Interactivo:** Componente gráfico sin distinción de género que ejecuta las pautas de movimiento de miembros superiores y permite personalización de estilos estéticos.
 3. **Motor de Sesión (Libre / Niveles):** Administra la secuencia de ejecución de los ejercicios y la progresión gradual por niveles.
 4. **Módulo de Persistencia:** Almacena los progresos alcanzados para permitir retomar actividades.
+
+## 📊 Diagrama de Casos de Uso
+
+![Diagrama de Casos de Uso](img/casos-de-uso.png)
